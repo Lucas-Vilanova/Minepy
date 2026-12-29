@@ -24,3 +24,9 @@ W, A, S, D - Movement
 
 Left Click - Break Blocks
 Right Click - Place Selected Block
+
+## Screenshots
+
+![Minepy Screenshot1](screenshots/screenshot1.png)
+
+![Minepy Screenshot2](screenshots/screenshot2.png)
