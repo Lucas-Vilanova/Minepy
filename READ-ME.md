@@ -27,6 +27,6 @@ Right Click - Place Selected Block
 
 ## Screenshots
 
-![Minepy Screenshot1](screenshots/screenshot1.png)
+![Minepy Screenshot1](screenshot1.png)
 
-![Minepy Screenshot2](screenshots/screenshot2.png)
+![Minepy Screenshot2](screenshot2.png)
