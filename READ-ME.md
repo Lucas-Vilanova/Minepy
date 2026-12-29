@@ -3,6 +3,8 @@ This is a prototype for a minecraft-like sandbox game, using python and Panda3D.
 
 The project explores first-person movement, physics, collision detection and interactive block manipulation.
 
+DISCLAIMER: MOST OF THE CODE IS IN BRAZILIAN PORTUGUESE
+
 ## Keys
 1 - Select Grass
 2 - Select Dirt
