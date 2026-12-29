@@ -3,7 +3,7 @@ This is a prototype for a minecraft-like sandbox game, using python and Panda3D.
 
 The project explores first-person movement, physics, collision detection and interactive block manipulation.
 
-# Keys
+## Keys
 1 - Select Grass
 2 - Select Dirt
 3 - Select Sand
